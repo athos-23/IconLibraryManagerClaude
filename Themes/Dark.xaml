@@ -1,0 +1,8 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="AppBackground" Color="#181A1F"/>
+    <SolidColorBrush x:Key="CardBackground" Color="#23262D"/>
+    <SolidColorBrush x:Key="AppText" Color="#F1F2F4"/>
+    <SolidColorBrush x:Key="MutedText" Color="#A7AEBB"/>
+    <SolidColorBrush x:Key="CardBorder" Color="#363A43"/>
+</ResourceDictionary>
